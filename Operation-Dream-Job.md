@@ -1,8 +1,3 @@
-DARC Notes
-# Operation Dream Job
-
-## Navigating the Threat: Understanding Operation Dream Job
-
 Operation Dream Job is a sophisticated cyberespionage campaign orchestrated by the Lazarus group, a North Korean threat actor known for its association with various high-profile attacks. This ongoing operation employs advanced tactics to compromise targets, primarily focusing on individuals working in software or decentralized finance (DeFi) platforms.
 
 ## Attack methodology
