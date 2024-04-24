@@ -1,4 +1,4 @@
 # Campaigns
 
-* [Phobos Ransomware](phobos-ransomware)
+* [Phobos Ransomware](phobos)
 * [Operation Dream Job](operation-dream-job)
