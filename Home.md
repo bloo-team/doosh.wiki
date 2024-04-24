@@ -1,3 +1,7 @@
-Welcome to the doosh wiki!
+Doosh!
 
-Hi!
+* [Campaigns](campaigns)
+
+
+
+* [Contribute](contribute)
