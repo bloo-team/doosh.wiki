@@ -1,8 +1,3 @@
-DARC Notes
-# Phobos Ransomware
-
-## Navigating the Threat: Understanding Phobos Ransomware
-
 Phobos Ransomware operates on a ransomware-as-a-service (RaaS) model, and its impact has been notably felt across state, local, tribal, and territorial (SLTT) governments. Municipalities, emergency services, educational institutions, and critical infrastructure entities have fallen victim to Phobos, resulting in substantial ransom payouts.
 
 ### Attack methodology
@@ -41,17 +36,17 @@ DARC team recommends following the guidance from the CISA in their latest CSA. T
 
 ## DARC Managed Threat Hunting Queries
 
-1. Disable User Account Control (UAC):
+1. Disable User Account Control (UAC)
 ```
 stream=win-audit where action='POLICY_CHANGED' and object='%CurrentVersion\Policies\System%EnableLUA%0' | select User, SrcIP, System
 ```
 
-2. Invoking accessible feature (Sticky Keys backdoor setup):
+2. Invoking accessible feature (Sticky Keys backdoor setup)
 ```
 stream=win-audit where action='POLICY_CHANGED' and (object='%Image File Execution Options%' and object='%sethc.exe%Magnify.exe%HelpPane.exe%utilman.exe') | select User, SrcIP, System
 ```
 
-3. RDP and disabling network-level authentication:
+3. RDP and disabling network-level authentication
 ```
 stream=win-audit where action='POLICY_CHANGED' and (object='%Terminal Services%Terminal Server%RDP-Tcp') | select User, SrcIP, System
 ```
