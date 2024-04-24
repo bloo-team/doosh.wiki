@@ -24,29 +24,29 @@ The attack methodology used by this campaign can be outlined as follows:
 ## Interim guidance
 
 DARC team recommends the following guidance / best practices:
-- **Email Security Measures**:
+- **Email Security Measures**
   - Enable Email Filtering: Implement advanced email filtering solutions to identify and block phishing emails, especially those containing job offers. Regularly update and configure filters to adapt to evolving threat patterns.
-- **Web Proxy Restrictions**:
+- **Web Proxy Restrictions**
   - Restrict Access to Unnecessary Websites: Configure web proxies to restrict access to websites not relevant to business operations. Block access to job recruitment platforms known to be exploited by threat actors.
-- **Endpoint Security Configurations**:
+- **Endpoint Security Configurations**
   - Application Whitelisting: Deploy application whitelisting to allow only authorized applications to run on endpoints. This helps prevent the execution of unauthorized C++ malware payloads like "PlankWalk."
-- **Firewall Rules and IP Blocking**:
+- **Firewall Rules and IP Blocking**
   - Update Firewall Rules: Regularly update firewall rules to block connections to known malicious IP addresses associated with Operation Dream Job. Implement IP blocking for suspicious traffic patterns.
-- **DNS Filtering**:
+- **DNS Filtering**
   - Implement DNS Filtering: Use DNS filtering solutions to block access to malicious domains associated with the Lazarus group. This helps disrupt the command and control infrastructure.
-- **Multi-Factor Authentication (MFA)**:
+- **Multi-Factor Authentication (MFA)**
   - Enforce MFA Policies: Strengthen authentication by enforcing multi-factor authentication (MFA) for accessing critical systems. This mitigates the risk of unauthorized access, especially during the recruitment process.
-- **Malware Detection Solutions**:
+- **Malware Detection Solutions**
   - Deploy Advanced Malware Detection: Invest in advanced malware detection tools capable of identifying and blocking known Lazarus group malware such as "TOUCHMOVE," "SIDESHOW," and "TOUCHSHIFT."
-- **PowerShell Security Configurations**:
+- **PowerShell Security Configurations**
   - Restrict PowerShell Usage: Limit the use of PowerShell for end-users and ensure that it is only used for legitimate purposes. Monitor and restrict PowerShell script execution to prevent the deployment of "CloudBurst" malware.
-- **Web Security Best Practices**:
+- **Web Security Best Practices**
   - Update and Patch Web Applications: Regularly update and patch web applications, especially content management systems like WordPress. Address vulnerabilities to mitigate the risk of remote template injections.
-- **Registry Access Control**:
+- **Registry Access Control**
   - Enhance Registry Access Controls: Strengthen access controls for the Windows Registry to prevent unauthorized modifications. Regularly review and monitor changes to the registry, focusing on persistence mechanisms.
-- **Network Intrusion Prevention**:
+- **Network Intrusion Prevention**
   - Implement Network Intrusion Prevention: Deploy network intrusion prevention systems (NIPS) to detect and block malicious activities associated with Operation Dream Job. Customize NIPS rules to match threat signatures.
-- **User Privilege Management**:
+- **User Privilege Management**
   - Regularly Review User Privileges: Conduct regular reviews of user privileges and enforce the principle of least privilege. Limit user access to critical systems to prevent unauthorized changes.
 
 ## DARC Managed Threat Hunting Queries
